@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>หน้าแรก | โหล่งฮิมคาว</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo"><i class="ri-home-smile-fill"></i> โหล่งฮิมคาว</a>
+        <div class="nav-menu">
+            <a href="index.html" class="active">หน้าแรก</a>
+            <a href="workshops.html">เวิร์กช็อป</a>
+            <a href="map.html">แผนที่</a>
+        </div>
+        <div><a href="login.html" class="btn btn-primary">เข้าสู่ระบบ</a></div>
+    </nav>
+
+    <div class="container">
+        <div style="background-color: var(--secondary); color: white; border-radius: 1.5rem; padding: 4rem 2rem; text-align: center; margin-bottom: 3rem; background-image: url('https://www.transparenttextures.com/patterns/cubes.png');">
+            <span style="background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; font-size: 0.8rem;">ท่องเที่ยววิถีชุมชน</span>
+            <h1 style="font-size: 3rem; margin: 1rem 0;">สัมผัสวิถี Slow Life<br>ที่โหล่งฮิมคาว</h1>
+            <p style="opacity: 0.9; margin-bottom: 2rem;">แหล่งรวมงานหัตถกรรม อาหารพื้นเมือง และบรรยากาศสุดร่มรื่น</p>
+            <a href="workshops.html" class="btn btn-primary">ดูเวิร์กช็อปแนะนำ</a>
+            <a href="map.html" class="btn btn-outline" style="color: white; border-color: white; margin-left: 10px;">สำรวจแผนที่</a>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-bottom: 4rem; text-align: center;">
+            <div style="background: white; padding: 1.5rem; border-radius: 1rem; border: 1px solid var(--border);">
+                <i class="ri-t-shirt-line" style="font-size: 2rem; color: var(--primary);"></i>
+                <h4 style="margin-top: 10px;">มัดย้อมคราม</h4>
+            </div>
+            <div style="background: white; padding: 1.5rem; border-radius: 1rem; border: 1px solid var(--border);">
+                <i class="ri-cup-line" style="font-size: 2rem; color: var(--primary);"></i>
+                <h4 style="margin-top: 10px;">งานปั้นดิน</h4>
+            </div>
+            <div style="background: white; padding: 1.5rem; border-radius: 1rem; border: 1px solid var(--border);">
+                <i class="ri-restaurant-line" style="font-size: 2rem; color: var(--primary);"></i>
+                <h4 style="margin-top: 10px;">อาหารพื้นเมือง</h4>
+            </div>
+            <div style="background: white; padding: 1.5rem; border-radius: 1rem; border: 1px solid var(--border);">
+                <i class="ri-store-2-line" style="font-size: 2rem; color: var(--primary);"></i>
+                <h4 style="margin-top: 10px;">ร้านค้าชุมชน</h4>
+            </div>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: end; margin-bottom: 1.5rem;">
+            <h2>เวิร์กช็อปยอดนิยม</h2>
+            <a href="workshops.html" style="color: var(--primary);">ดูทั้งหมด ></a>
+        </div>
+
+        <div class="grid-cards">
+            <a href="workshop-detail.html" class="card">
+                <img src="https://images.unsplash.com/photo-1596263576924-4af340a35c24?w=500" class="card-img">
+                <div class="card-body">
+                    <span class="badge badge-hot">แนะนำ</span>
+                    <h3>ย้อมผ้าครามธรรมชาติ</h3>
+                    <p style="color: var(--text-gray); font-size: 0.9rem;">ร้านบ้านคราม</p>
+                    <div style="margin-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+                        <span style="color: var(--primary); font-weight: bold; font-size: 1.1rem;">800฿</span>
+                        <span class="btn btn-primary" style="padding: 0.3rem 1rem; font-size: 0.8rem;">จองเลย</span>
+                    </div>
+                </div>
+            </a>
+            
+             <a href="workshop-detail.html" class="card">
+                <img src="https://images.unsplash.com/photo-1590611936760-069db7b72605?w=500" class="card-img">
+                <div class="card-body">
+                    <span class="badge badge-new">ขายดี</span>
+                    <h3>ปั้นเซรามิกด้วยมือ</h3>
+                    <p style="color: var(--text-gray); font-size: 0.9rem;">ร้านเฮือนดิน</p>
+                    <div style="margin-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+                        <span style="color: var(--primary); font-weight: bold; font-size: 1.1rem;">650฿</span>
+                        <span class="btn btn-primary" style="padding: 0.3rem 1rem; font-size: 0.8rem;">จองเลย</span>
+                    </div>
+                </div>
+            </a>
+            
+             <a href="workshop-detail.html" class="card">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500" class="card-img">
+                <div class="card-body">
+                    <span class="badge badge-hot">Hot</span>
+                    <h3>ทำอาหารล้านนา</h3>
+                    <p style="color: var(--text-gray); font-size: 0.9rem;">ครัวแม่ศรี</p>
+                    <div style="margin-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+                        <span style="color: var(--primary); font-weight: bold; font-size: 1.1rem;">750฿</span>
+                        <span class="btn btn-primary" style="padding: 0.3rem 1rem; font-size: 0.8rem;">จองเลย</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>สมัครสมาชิก</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-layout">
+        <div class="auth-bg">
+            <div style="position: absolute; bottom: 3rem; left: 3rem; color: white;">
+                <h1 style="font-size: 3rem; line-height: 1;">ร่วมเป็นส่วนหนึ่ง<br>ของชุมชน</h1>
+            </div>
+        </div>
+        <div class="auth-content">
+            <div style="text-align: right; margin-bottom: 2rem;">
+                <a href="index.html" style="font-size: 1.5rem; color: #999;">&times;</a>
+            </div>
+            <h2 style="font-size: 2rem; margin-bottom: 0.5rem;">ลงทะเบียน</h2>
+            <p style="color: var(--text-gray); margin-bottom: 2rem;">สร้างบัญชีใหม่เพื่อเริ่มต้นใช้งาน</p>
+
+            <form>
+                <div class="form-group">
+                    <label class="form-label">ชื่อ - นามสกุล</label>
+                    <input type="text" class="form-input" placeholder="สมชาย ใจดี">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">เบอร์โทรศัพท์</label>
+                    <input type="tel" class="form-input" placeholder="08x-xxx-xxxx">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">อีเมล</label>
+                    <input type="email" class="form-input" placeholder="name@example.com">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">รหัสผ่าน</label>
+                    <input type="password" class="form-input" placeholder="กำหนดรหัสผ่าน">
+                </div>
+                <button type="button" class="btn btn-primary btn-block" style="padding: 0.8rem;" onclick="window.location.href='index.html'">สมัครสมาชิก</button>
+            </form>
+
+            <p style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-gray);">
+                มีบัญชีอยู่แล้ว? <a href="login.html" style="color: var(--primary); font-weight: 600;">เข้าสู่ระบบ</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

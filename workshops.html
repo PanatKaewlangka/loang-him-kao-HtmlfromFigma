@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>เวิร์กช็อปทั้งหมด</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo"><i class="ri-home-smile-fill"></i> โหล่งฮิมคาว</a>
+        <div class="nav-menu">
+            <a href="index.html">หน้าแรก</a>
+            <a href="workshops.html" class="active">เวิร์กช็อป</a>
+            <a href="map.html">แผนที่</a>
+        </div>
+        <div><a href="login.html" class="btn btn-primary">เข้าสู่ระบบ</a></div>
+    </nav>
+
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 2rem;">
+            <h1>เวิร์กช็อปทั้งหมด</h1>
+            <p style="color: var(--text-gray);">ค้นหากิจกรรมที่คุณสนใจในชุมชน</p>
+            <div style="max-width: 500px; margin: 1.5rem auto; position: relative;">
+                <input type="text" placeholder="ค้นหาชื่อร้าน, กิจกรรม..." class="form-input" style="padding-left: 2.5rem; border-radius: 50px;">
+                <i class="ri-search-line" style="position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: #999;"></i>
+            </div>
+        </div>
+
+        <div class="workshop-layout">
+            <aside class="sidebar">
+                <div style="margin-bottom: 1.5rem;">
+                    <span class="filter-title">หมวดหมู่</span>
+                    <label class="checkbox-item"><input type="checkbox" checked> ทั้งหมด</label>
+                    <label class="checkbox-item"><input type="checkbox"> ผ้ามัดย้อม</label>
+                    <label class="checkbox-item"><input type="checkbox"> เซรามิก</label>
+                    <label class="checkbox-item"><input type="checkbox"> อาหาร/เครื่องดื่ม</label>
+                </div>
+                <div>
+                    <span class="filter-title">ช่วงราคา</span>
+                    <label class="checkbox-item"><input type="checkbox"> ต่ำกว่า 500 บาท</label>
+                    <label class="checkbox-item"><input type="checkbox"> 500 - 1,000 บาท</label>
+                </div>
+            </aside>
+
+            <main class="grid-cards">
+                <a href="workshop-detail.html" class="card">
+                    <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=500" class="card-img">
+                    <div class="card-body">
+                        <span class="badge badge-hot">แนะนำ</span>
+                        <h3>ย้อมผ้าครามธรรมชาติ</h3>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">ร้านบ้านคราม</p>
+                        <div style="margin-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+                            <span style="color: var(--primary); font-weight: bold; font-size: 1.1rem;">800฿</span>
+                            <span class="btn btn-primary" style="padding: 0.3rem 1rem; font-size: 0.8rem;">จองเลย</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="workshop-detail.html" class="card">
+                    <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=500" class="card-img">
+                    <div class="card-body">
+                        <span class="badge badge-new">ใหม่</span>
+                        <h3>ทำเทียนหอมดอกไม้</h3>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">ร้าน Scent of North</p>
+                        <div style="margin-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+                            <span style="color: var(--primary); font-weight: bold; font-size: 1.1rem;">450฿</span>
+                            <span class="btn btn-primary" style="padding: 0.3rem 1rem; font-size: 0.8rem;">จองเลย</span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="workshop-detail.html" class="card">
+                    <img src="https://images.unsplash.com/photo-1590611936760-069db7b72605?w=500" class="card-img">
+                    <div class="card-body">
+                        <h3>ปั้นเซรามิกด้วยมือ</h3>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">ร้านเฮือนดิน</p>
+                        <div style="margin-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+                            <span style="color: var(--primary); font-weight: bold; font-size: 1.1rem;">650฿</span>
+                            <span class="btn btn-primary" style="padding: 0.3rem 1rem; font-size: 0.8rem;">จองเลย</span>
+                        </div>
+                    </div>
+                </a>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
