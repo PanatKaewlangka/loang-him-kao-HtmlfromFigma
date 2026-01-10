@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สร้างชุมชนใหม่ - LHKEM Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; padding: 0; font-family: 'Prompt', sans-serif; background-color: #F3F4F6; color: #1F2937; }
+        
+        /* Layout */
+        .admin-container {
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        /* Card Form */
+        .form-card {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Input Styles */
+        .form-group { margin-bottom: 24px; }
+        .form-label { display: block; font-weight: 500; margin-bottom: 8px; color: #374151; }
+        .form-input {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #D1D5DB;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: 'Prompt';
+            box-sizing: border-box; /* สำคัญ: ไม่ให้ input ทะลุกรอบ */
+            transition: border-color 0.2s;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #2F5C48;
+            box-shadow: 0 0 0 3px rgba(47, 92, 72, 0.1);
+        }
+
+        /* Grid for 2 columns */
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+        /* Buttons */
+        .btn-group { display: flex; justify-content: flex-end; gap: 16px; margin-top: 40px; pt: 20px; border-top: 1px solid #E5E7EB; }
+        .btn { padding: 12px 32px; border-radius: 8px; font-weight: 600; cursor: pointer; font-family: 'Prompt'; font-size: 16px; }
+        .btn-cancel { background: white; border: 1px solid #D1D5DB; color: #374151; }
+        .btn-save { background: #EA580C; border: none; color: white; }
+
+        /* Toggle Switch */
+        .toggle-switch { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+        .switch-bg { width: 44px; height: 24px; background: #E5E7EB; border-radius: 50px; position: relative; transition: 0.3s; }
+        .switch-circle { width: 20px; height: 20px; background: white; border-radius: 50%; position: absolute; top: 2px; left: 2px; transition: 0.3s; box-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+        
+        /* Checkbox Logic (Hidden) */
+        input[type="checkbox"]:checked + .switch-bg { background-color: #2F5C48; }
+        input[type="checkbox"]:checked + .switch-bg .switch-circle { transform: translateX(20px); }
+    </style>
+</head>
+<body>
+
+    <div class="admin-container">
+        
+        <div style="margin-bottom: 30px;">
+            <a href="#" style="text-decoration: none; color: #6B7280; display: flex; align-items: center; gap: 8px; margin-bottom: 12px; font-size: 14px;">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"></path></svg>
+                กลับไปหน้าจัดการชุมชน
+            </a>
+            <h1 style="font-size: 32px; font-weight: 700; color: #111827; margin: 0;">สร้างชุมชนใหม่</h1>
+            <p style="color: #6B7280; margin-top: 8px;">กรอกข้อมูลพื้นฐานเพื่อเปิดพื้นที่ชุมชนในระบบ (ข้อมูลรายละเอียดอื่นๆ ให้ Admin ชุมชนเป็นผู้จัดการ)</p>
+        </div>
+
+        <div class="form-card">
+            <form>
+                <div style="margin-bottom: 30px;">
+                    <h3 style="font-size: 18px; color: #2F5C48; border-bottom: 1px solid #E5E7EB; padding-bottom: 10px; margin-bottom: 20px;">ข้อมูลพื้นฐาน (Required)</h3>
+                    
+                    <div class="form-group">
+                        <label class="form-label">ชื่อชุมชน (Community Name) <span style="color: #EF4444;">*</span></label>
+                        <input type="text" class="form-input" placeholder="เช่น ชุมชนโหล่งฮิมคาว, บ้านข้างวัด" required>
+                    </div>
+
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label class="form-label">จังหวัด</label>
+                            <select class="form-input">
+                                <option>เชียงใหม่</option>
+                                <option>เชียงราย</option>
+                                <option>ลำพูน</option>
+                                </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">อำเภอ</label>
+                            <select class="form-input">
+                                <option>สันกำแพง</option>
+                                <option>เมือง</option>
+                                <option>แม่ริม</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 30px;">
+                    <h3 style="font-size: 18px; color: #2F5C48; border-bottom: 1px solid #E5E7EB; padding-bottom: 10px; margin-bottom: 20px;">การตั้งค่าระบบ</h3>
+                    
+                    <div class="form-group">
+                        <label class="form-label">URL Slug (สำหรับลิงก์เข้าชม)</label>
+                        <div style="display: flex; align-items: center;">
+                            <span style="background: #F3F4F6; padding: 12px; border: 1px solid #D1D5DB; border-right: none; border-radius: 8px 0 0 8px; color: #6B7280;">lhkem.com/community/</span>
+                            <input type="text" class="form-input" style="border-radius: 0 8px 8px 0;" placeholder="loeng-him-kaw">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked style="display: none;">
+                            <div class="switch-bg"><div class="switch-circle"></div></div>
+                            <span style="font-weight: 500; color: #374151;">เปิดใช้งานทันที (Active)</span>
+                        </label>
+                        <p style="font-size: 12px; color: #6B7280; margin-top: 6px; margin-left: 56px;">หากปิดไว้ ชุมชนนี้จะยังไม่แสดงบนหน้าเว็บหลักจนกว่าจะพร้อม</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 style="font-size: 18px; color: #2F5C48; border-bottom: 1px solid #E5E7EB; padding-bottom: 10px; margin-bottom: 20px;">กำหนดผู้ดูแล (Admin)</h3>
+                    
+                    <div class="form-group">
+                        <label class="form-label">อีเมล Admin ชุมชน (ถ้ามี)</label>
+                        <input type="email" class="form-input" placeholder="admin@community.com">
+                        <p style="font-size: 12px; color: #6B7280; margin-top: 6px;">ระบบจะส่งคำเชิญไปทางอีเมล หากยังไม่มีให้เว้นว่างไว้</p>
+                    </div>
+                </div>
+
+                <div class="btn-group">
+                    <button type="button" class="btn btn-cancel">ยกเลิก</button>
+                    <button type="button" class="btn btn-save">บันทึกและสร้างชุมชน</button>
+                </div>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+</html>
